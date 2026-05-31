@@ -48,8 +48,6 @@ python run.py cases/case1_feasible_even
 pytest -q
 ```
 
-Out of the box, `tests/test_smoke.py` passes and `tests/test_cases.py` fails —
-the latter is your target. Go beyond those four cases with your own tests.
 
 ## Implementation Notes & Approach
 
